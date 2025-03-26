@@ -131,12 +131,12 @@
     "url": "git+ssh://git@github.com/amazingSurge/jquery-asGradient.git"
   },
   "scripts": {
-    "build": "npm run prestart && gulp build",
+    "build": "node init && npm run prestart && gulp build",
     "deploy": "gulp deploy",
     "deploy:prepare": "gulp deploy:prepare",
     "prestart": "npm install",
     "release": "gulp release",
-    "start": "gulp serve",
+    "start": "node init && gulp serve",
     "test": "gulp test"
   },
   "title": "jQuery asGradient",
